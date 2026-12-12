@@ -82,6 +82,21 @@ const Portfolio = () => {
             </div>
           </div>
         </div>
+
+        {/* Project 6: RAG Support Agent + Evals */}
+        <div className="portfolio-item">
+          <div className="image">
+            <img src="images/port7.jpg" alt="RAG support agent with evals" />
+          </div>
+          <div className="hover-item">
+            <h3 style={{ textAlign: "center", padding: "0 1rem" }}>RAG Support Agent with Evals (Python)</h3>
+            <div className="icons">
+              <a href="https://github.com/EvansRigopoulos/evals-pipeline" className="icon" target="_blank" rel="noreferrer">
+                <i className="fa-brands fa-github"></i>
+              </a>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   );
